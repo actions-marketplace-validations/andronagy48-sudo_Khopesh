@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-11-30T05:14:59Z",
+  "generated_at": "2026-12-07T05:17:57Z",
   "provenance": "authoritative",
   "sources": {
     "network_services": "NIST NVD CVE API 2.0 (virtualMatchString per CPE)",
@@ -178445,9 +178445,11 @@
     {
       "ecosystem": "PyPI",
       "package": "bleach",
-      "cve": "GHSA-gj48-438w-jh9v",
+      "cve": "CVE-2026-145194",
       "osv_id": "GHSA-gj48-438w-jh9v",
-      "aliases": [],
+      "aliases": [
+        "CVE-2026-145194"
+      ],
       "cvss": null,
       "severity": "MEDIUM",
       "summary": "Bleach clean() / Cleaner() fails to sanitize dangerous URI schemes in allowed formaction attributes",
@@ -178861,9 +178863,10 @@
     {
       "ecosystem": "PyPI",
       "package": "certifi",
-      "cve": "GHSA-6q48-6c7w-9gw2",
+      "cve": "CVE-2026-144304",
       "osv_id": "GHSA-6q48-6c7w-9gw2",
       "aliases": [
+        "CVE-2026-144304",
         "PYSEC-2026-4320"
       ],
       "cvss": null,
@@ -178975,9 +178978,10 @@
     {
       "ecosystem": "PyPI",
       "package": "certifi",
-      "cve": "PYSEC-2026-4320",
+      "cve": "CVE-2026-144304",
       "osv_id": "PYSEC-2026-4320",
       "aliases": [
+        "CVE-2026-144304",
         "GHSA-6q48-6c7w-9gw2"
       ],
       "cvss": 3.1,
@@ -191207,6 +191211,28 @@
     {
       "ecosystem": "PyPI",
       "package": "filelock",
+      "cve": "CVE-2026-144395",
+      "osv_id": "GHSA-22wc-j8c9-7gxg",
+      "aliases": [
+        "CVE-2026-144395"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
       "cve": "CVE-2026-112906",
       "osv_id": "GHSA-2g95-wg33-c5x2",
       "aliases": [
@@ -191229,6 +191255,28 @@
     {
       "ecosystem": "PyPI",
       "package": "filelock",
+      "cve": "CVE-2026-144405",
+      "osv_id": "GHSA-386w-3w6q-9c53",
+      "aliases": [
+        "CVE-2026-144405"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "3.13.2",
+          "introduced_exclusive": false,
+          "fixed": "4.2.12",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
       "cve": "CVE-2026-112907",
       "osv_id": "GHSA-567q-5qvw-pf92",
       "aliases": [
@@ -191243,6 +191291,50 @@
           "introduced": "3.22.0",
           "introduced_exclusive": false,
           "fixed": "4.2.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144339",
+      "osv_id": "GHSA-57mc-wxv7-332q",
+      "aliases": [
+        "CVE-2026-144339"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144338",
+      "osv_id": "GHSA-5qxg-3g64-7g62",
+      "aliases": [
+        "CVE-2026-144338"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
           "last_affected": null
         }
       ],
@@ -191287,6 +191379,138 @@
           "introduced": null,
           "introduced_exclusive": false,
           "fixed": "4.2.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144351",
+      "osv_id": "GHSA-69rv-9gxw-r2jh",
+      "aliases": [
+        "CVE-2026-144351"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "4.2.1",
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144389",
+      "osv_id": "GHSA-6hxh-7x44-pwfg",
+      "aliases": [
+        "CVE-2026-144389"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144403",
+      "osv_id": "GHSA-6w8w-m5rc-xhvp",
+      "aliases": [
+        "CVE-2026-144403"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144382",
+      "osv_id": "GHSA-7mx6-8qvh-pvc4",
+      "aliases": [
+        "CVE-2026-144382"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144388",
+      "osv_id": "GHSA-8f2v-28m2-26xx",
+      "aliases": [
+        "CVE-2026-144388"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144383",
+      "osv_id": "GHSA-8gxc-gmm5-cjc4",
+      "aliases": [
+        "CVE-2026-144383"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Failed async release can unlock under a later holder",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
           "last_affected": null
         }
       ],
@@ -191383,6 +191607,28 @@
     {
       "ecosystem": "PyPI",
       "package": "filelock",
+      "cve": "CVE-2026-144340",
+      "osv_id": "GHSA-c7vg-7rqj-fjhq",
+      "aliases": [
+        "CVE-2026-144340"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "filelock: Untrusted lock waits can stall release of private async locks",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
       "cve": "CVE-2026-112914",
       "osv_id": "GHSA-crv4-6mhj-j5jh",
       "aliases": [
@@ -191427,6 +191673,94 @@
     {
       "ecosystem": "PyPI",
       "package": "filelock",
+      "cve": "CVE-2026-144335",
+      "osv_id": "GHSA-cx2x-xp53-fq3w",
+      "aliases": [
+        "CVE-2026-144335"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144392",
+      "osv_id": "GHSA-f37p-fqrx-f498",
+      "aliases": [
+        "CVE-2026-144392"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144333",
+      "osv_id": "GHSA-f65c-c2qh-wf3m",
+      "aliases": [
+        "CVE-2026-144333"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144394",
+      "osv_id": "GHSA-fff3-xpx8-wvvv",
+      "aliases": [
+        "CVE-2026-144394"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
       "cve": "CVE-2026-112934",
       "osv_id": "GHSA-fj95-fr6c-h845",
       "aliases": [
@@ -191441,6 +191775,28 @@
           "introduced": "4.0.0",
           "introduced_exclusive": false,
           "fixed": "4.2.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144334",
+      "osv_id": "GHSA-fmp2-7mgr-gp5h",
+      "aliases": [
+        "CVE-2026-144334"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
           "last_affected": null
         }
       ],
@@ -191471,6 +191827,116 @@
     {
       "ecosystem": "PyPI",
       "package": "filelock",
+      "cve": "CVE-2026-144381",
+      "osv_id": "GHSA-gqj6-5294-r46r",
+      "aliases": [
+        "CVE-2026-144381"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Strict soft lock can chmod unrelated directory",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144350",
+      "osv_id": "GHSA-gvhc-qmqx-22pq",
+      "aliases": [
+        "CVE-2026-144350"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: SoftFileLock recovery can admit two holders through a live break name",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "4.2.1",
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144384",
+      "osv_id": "GHSA-h4mc-mqxc-5vrm",
+      "aliases": [
+        "CVE-2026-144384"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144353",
+      "osv_id": "GHSA-hjx8-83j4-9x3q",
+      "aliases": [
+        "CVE-2026-144353"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144387",
+      "osv_id": "GHSA-j77v-qg7h-37qr",
+      "aliases": [
+        "CVE-2026-144387"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
       "cve": "CVE-2026-112936",
       "osv_id": "GHSA-j8f7-rjxc-mr56",
       "aliases": [
@@ -191485,6 +191951,50 @@
           "introduced": "3.20.4",
           "introduced_exclusive": false,
           "fixed": "4.0.9",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144349",
+      "osv_id": "GHSA-jcf5-mpj4-xfg8",
+      "aliases": [
+        "CVE-2026-144349"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "filelock: ReadWriteLock can remove unrelated empty directories",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "4.2.1",
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144342",
+      "osv_id": "GHSA-jcqr-c9r9-vgjh",
+      "aliases": [
+        "CVE-2026-144342"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
           "last_affected": null
         }
       ],
@@ -191515,6 +192025,28 @@
     {
       "ecosystem": "PyPI",
       "package": "filelock",
+      "cve": "CVE-2026-144393",
+      "osv_id": "GHSA-jw9g-h6rh-jp8v",
+      "aliases": [
+        "CVE-2026-144393"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
       "cve": "CVE-2026-112938",
       "osv_id": "GHSA-m462-7rxw-wvpg",
       "aliases": [
@@ -191529,6 +192061,72 @@
           "introduced": "3.30.0",
           "introduced_exclusive": false,
           "fixed": "4.2.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144391",
+      "osv_id": "GHSA-q5j8-xrw5-8mhf",
+      "aliases": [
+        "CVE-2026-144391"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144336",
+      "osv_id": "GHSA-qg3h-xpfc-449f",
+      "aliases": [
+        "CVE-2026-144336"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144404",
+      "osv_id": "GHSA-qhq2-c99f-cqjv",
+      "aliases": [
+        "CVE-2026-144404"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Read-only handles can strand strict lock claims on Windows",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
           "last_affected": null
         }
       ],
@@ -191604,6 +192202,50 @@
     {
       "ecosystem": "PyPI",
       "package": "filelock",
+      "cve": "CVE-2026-144352",
+      "osv_id": "GHSA-v72p-9mx4-gh3c",
+      "aliases": [
+        "CVE-2026-144352"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144385",
+      "osv_id": "GHSA-vggp-mrgc-7g8j",
+      "aliases": [
+        "CVE-2026-144385"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
       "cve": "CVE-2025-68146",
       "osv_id": "GHSA-w853-jp5j-5j7f",
       "aliases": [
@@ -191641,6 +192283,50 @@
           "introduced": "4.1.0",
           "introduced_exclusive": false,
           "fixed": "4.2.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144386",
+      "osv_id": "GHSA-x3f4-g3q6-f985",
+      "aliases": [
+        "CVE-2026-144386"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "cve": "CVE-2026-144341",
+      "osv_id": "GHSA-x9cq-qqfm-8972",
+      "aliases": [
+        "CVE-2026-144341"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "filelock: Readable database oplock delays async cancellation on Windows",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "4.2.12",
+          "introduced_exclusive": false,
+          "fixed": "4.3.0",
           "last_affected": null
         }
       ],
@@ -204115,7 +204801,7 @@
         {
           "introduced": null,
           "introduced_exclusive": false,
-          "fixed": "3.17.2",
+          "fixed": "3.18.0",
           "last_affected": null
         }
       ],
@@ -267151,6 +267837,90 @@
     },
     {
       "ecosystem": "npm",
+      "package": "cross-spawn",
+      "cve": "CVE-2026-137199",
+      "osv_id": "GHSA-ghv9-86vm-4v8m",
+      "aliases": [
+        "CVE-2026-137199"
+      ],
+      "cvss": null,
+      "severity": "CRITICAL",
+      "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.0.0",
+          "introduced_exclusive": false,
+          "fixed": "7.1.0",
+          "last_affected": null
+        },
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "6.0.7",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "cross-spawn",
+      "cve": "CVE-2026-137198",
+      "osv_id": "GHSA-m6qr-m48x-3xhh",
+      "aliases": [
+        "CVE-2026-137198"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.0.4",
+          "introduced_exclusive": false,
+          "fixed": "7.1.0",
+          "last_affected": null
+        },
+        {
+          "introduced": "6.0.6",
+          "introduced_exclusive": false,
+          "fixed": "6.0.7",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "cross-spawn",
+      "cve": "CVE-2026-137197",
+      "osv_id": "GHSA-w3gc-668g-rf8f",
+      "aliases": [
+        "CVE-2026-137197"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.0.0",
+          "introduced_exclusive": false,
+          "fixed": "7.1.1",
+          "last_affected": null
+        },
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "6.0.8",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
       "package": "debug",
       "cve": "CVE-2025-59144",
       "osv_id": "GHSA-4x49-vf9v-38px",
@@ -267709,6 +268479,28 @@
     {
       "ecosystem": "npm",
       "package": "dompurify",
+      "cve": "CVE-2026-144292",
+      "osv_id": "GHSA-hrxw-jjj6-2g2j",
+      "aliases": [
+        "CVE-2026-144292"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "3.5.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "dompurify",
       "cve": "GHSA-mjjq-c88q-qhr6",
       "osv_id": "GHSA-mjjq-c88q-qhr6",
       "aliases": [],
@@ -267815,6 +268607,28 @@
           "introduced": "3.4.13",
           "introduced_exclusive": false,
           "fixed": "3.4.16",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "dompurify",
+      "cve": "CVE-2026-140391",
+      "osv_id": "GHSA-qm7q-q8h9-jg8q",
+      "aliases": [
+        "CVE-2026-140391"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "3.4.18",
           "last_affected": null
         }
       ],
@@ -268177,6 +268991,28 @@
     {
       "ecosystem": "npm",
       "package": "engine.io",
+      "cve": "CVE-2026-144306",
+      "osv_id": "GHSA-c8pq-854x-25q2",
+      "aliases": [
+        "CVE-2026-144306"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "Socket.IO: Engine.IO DoS via memory exhaustion",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "6.6.13",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "engine.io",
       "cve": "CVE-2026-59724",
       "osv_id": "GHSA-gr94-w7qr-f4j3",
       "aliases": [
@@ -268285,6 +269121,28 @@
           "introduced": "4.0.0",
           "introduced_exclusive": false,
           "fixed": "6.2.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "engine.io",
+      "cve": "CVE-2026-137200",
+      "osv_id": "GHSA-v775-f652-7rv6",
+      "aliases": [
+        "CVE-2026-137200"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "6.6.12",
           "last_affected": null
         }
       ],
@@ -269086,7 +269944,8 @@
       "cve": "CVE-2026-12143",
       "osv_id": "GHSA-hmw2-7cc7-3qxx",
       "aliases": [
-        "CVE-2026-12143"
+        "CVE-2026-12143",
+        "CVE-2026-145492"
       ],
       "cvss": null,
       "severity": "HIGH",
@@ -269128,9 +269987,15 @@
       "source": "osv",
       "ranges": [
         {
-          "introduced": "9.0.0",
+          "introduced": "14.0.0",
           "introduced_exclusive": false,
           "fixed": "14.0.2",
+          "last_affected": null
+        },
+        {
+          "introduced": "9.0.0",
+          "introduced_exclusive": false,
+          "fixed": "13.0.7",
           "last_affected": null
         }
       ],
@@ -269159,6 +270024,50 @@
           "introduced": "10.2.0",
           "introduced_exclusive": false,
           "fixed": "10.5.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "glob",
+      "cve": "CVE-2026-144291",
+      "osv_id": "GHSA-c6wh-w8c3-cv3g",
+      "aliases": [
+        "CVE-2026-144291"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "14.0.6",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "glob",
+      "cve": "CVE-2026-137196",
+      "osv_id": "GHSA-qxr8-q827-836c",
+      "aliases": [
+        "CVE-2026-137196"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "13.0.5",
+          "introduced_exclusive": false,
+          "fixed": "14.0.6",
           "last_affected": null
         }
       ],
@@ -269869,6 +270778,74 @@
           "introduced": "4.0.0",
           "introduced_exclusive": false,
           "fixed": "4.1.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "http-proxy-middleware",
+      "cve": "CVE-2026-140102",
+      "osv_id": "GHSA-hvp5-3mrg-q5hg",
+      "aliases": [
+        "CVE-2026-140102"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "0.8.0",
+          "introduced_exclusive": false,
+          "fixed": "2.0.12",
+          "last_affected": null
+        },
+        {
+          "introduced": "3.0.0-beta.0",
+          "introduced_exclusive": false,
+          "fixed": "3.0.11",
+          "last_affected": null
+        },
+        {
+          "introduced": "4.0.0-beta.0",
+          "introduced_exclusive": false,
+          "fixed": "4.2.2",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "http-proxy-middleware",
+      "cve": "CVE-2026-140103",
+      "osv_id": "GHSA-vp89-2qrg-8fwc",
+      "aliases": [
+        "CVE-2026-140103"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "4.0.0-beta.0",
+          "introduced_exclusive": false,
+          "fixed": "4.2.1",
+          "last_affected": null
+        },
+        {
+          "introduced": "3.0.5",
+          "introduced_exclusive": false,
+          "fixed": "3.0.10",
+          "last_affected": null
+        },
+        {
+          "introduced": "2.0.9",
+          "introduced_exclusive": false,
+          "fixed": "2.0.11",
           "last_affected": null
         }
       ],
@@ -271325,6 +272302,28 @@
     {
       "ecosystem": "npm",
       "package": "minimatch",
+      "cve": "CVE-2026-141514",
+      "osv_id": "GHSA-3924-r96c-gp9w",
+      "aliases": [
+        "CVE-2026-141514"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "11.0.6",
+          "introduced_exclusive": false,
+          "fixed": "11.0.10",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "minimatch",
       "cve": "CVE-2026-26996",
       "osv_id": "GHSA-3ppc-4f35-3m26",
       "aliases": [
@@ -271453,6 +272452,50 @@
     {
       "ecosystem": "npm",
       "package": "minimatch",
+      "cve": "CVE-2026-140006",
+      "osv_id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.4.0",
+          "introduced_exclusive": false,
+          "fixed": "11.0.8",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "minimatch",
+      "cve": "CVE-2026-140008",
+      "osv_id": "GHSA-cf2h-pxjq-68xw",
+      "aliases": [
+        "CVE-2026-140008"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "11.0.0",
+          "introduced_exclusive": false,
+          "fixed": "11.0.7",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "minimatch",
       "cve": "CVE-2022-3517",
       "osv_id": "GHSA-f8q6-p94x-37v3",
       "aliases": [
@@ -271489,6 +272532,28 @@
           "introduced": "7.0.0",
           "introduced_exclusive": false,
           "fixed": "11.0.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "minimatch",
+      "cve": "CVE-2026-140007",
+      "osv_id": "GHSA-hqmv-qgp3-jx75",
+      "aliases": [
+        "CVE-2026-140007"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "minimatch: Global pattern cache retains large expansions, enabling memory exhaustion",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "11.0.3",
+          "introduced_exclusive": false,
+          "fixed": "11.0.8",
           "last_affected": null
         }
       ],
@@ -271677,6 +272742,46 @@
           "introduced": "2.18.0",
           "introduced_exclusive": false,
           "fixed": "2.29.4",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "mongoose",
+      "cve": "CVE-2026-142595",
+      "osv_id": "GHSA-25v4-hrwm-qj9f",
+      "aliases": [
+        "CVE-2026-142595"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "6.13.13",
+          "last_affected": null
+        },
+        {
+          "introduced": "7.0.0",
+          "introduced_exclusive": false,
+          "fixed": "7.8.14",
+          "last_affected": null
+        },
+        {
+          "introduced": "8.0.0",
+          "introduced_exclusive": false,
+          "fixed": "8.24.10",
+          "last_affected": null
+        },
+        {
+          "introduced": "9.0.0",
+          "introduced_exclusive": false,
+          "fixed": "9.12.2",
           "last_affected": null
         }
       ],
@@ -272077,6 +273182,28 @@
     {
       "ecosystem": "npm",
       "package": "mongoose",
+      "cve": "CVE-2026-142608",
+      "osv_id": "GHSA-rxm2-55pg-68q6",
+      "aliases": [
+        "CVE-2026-142608"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "6.3.5",
+          "introduced_exclusive": false,
+          "fixed": "6.13.13",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "mongoose",
       "cve": "CVE-2025-23061",
       "osv_id": "GHSA-vg7j-7cwx-8wgw",
       "aliases": [
@@ -272186,6 +273313,34 @@
           "introduced": "9.0.0",
           "introduced_exclusive": false,
           "fixed": "9.11.4",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "mongoose",
+      "cve": "CVE-2026-142596",
+      "osv_id": "GHSA-xfcm-rmv3-crmq",
+      "aliases": [
+        "CVE-2026-142596"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "8.5.0",
+          "introduced_exclusive": false,
+          "fixed": "8.24.10",
+          "last_affected": null
+        },
+        {
+          "introduced": "9.0.0",
+          "introduced_exclusive": false,
+          "fixed": "9.12.2",
           "last_affected": null
         }
       ],
@@ -275219,6 +276374,28 @@
     {
       "ecosystem": "npm",
       "package": "node-forge",
+      "cve": "CVE-2026-85393",
+      "osv_id": "GHSA-2g46-22mc-6gwp",
+      "aliases": [
+        "CVE-2026-85393"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "1.4.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "node-forge",
       "cve": "CVE-2022-24773",
       "osv_id": "GHSA-2r2c-g63r-vccr",
       "aliases": [
@@ -275591,28 +276768,6 @@
     {
       "ecosystem": "npm",
       "package": "node-forge",
-      "cve": "CVE-2026-85393",
-      "osv_id": "GHSA-86w9-cpqp-85rv",
-      "aliases": [
-        "CVE-2026-85393"
-      ],
-      "cvss": null,
-      "severity": "HIGH",
-      "summary": "node-forge RSA PKCS#1 v1.5 signature verification accepts extra nested DigestAlgorithm elements",
-      "source": "osv",
-      "ranges": [
-        {
-          "introduced": null,
-          "introduced_exclusive": false,
-          "fixed": null,
-          "last_affected": "1.4.0"
-        }
-      ],
-      "versions": []
-    },
-    {
-      "ecosystem": "npm",
-      "package": "node-forge",
       "cve": "CVE-2022-0122",
       "osv_id": "GHSA-8fr3-hfg3-gpgp",
       "aliases": [
@@ -275933,6 +277088,28 @@
           "introduced": null,
           "introduced_exclusive": false,
           "fixed": "1.4.3",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "node-forge",
+      "cve": "CVE-2026-140099",
+      "osv_id": "GHSA-w73w-hhm4-q25p",
+      "aliases": [
+        "CVE-2026-140099"
+      ],
+      "cvss": null,
+      "severity": "LOW",
+      "summary": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "1.4.4",
           "last_affected": null
         }
       ],
@@ -279077,7 +280254,8 @@
       "cve": "CVE-2019-10752",
       "osv_id": "GHSA-m9jw-237r-gvfv",
       "aliases": [
-        "CVE-2019-10752"
+        "CVE-2019-10752",
+        "SNYK-JS-SEQUELIZE-459751"
       ],
       "cvss": null,
       "severity": "CRITICAL",
@@ -280058,6 +281236,28 @@
     {
       "ecosystem": "npm",
       "package": "tar",
+      "cve": "CVE-2026-140252",
+      "osv_id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.5.22",
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
       "cve": "CVE-2025-64118",
       "osv_id": "GHSA-29xp-372q-xqph",
       "aliases": [
@@ -280142,6 +281342,50 @@
     {
       "ecosystem": "npm",
       "package": "tar",
+      "cve": "CVE-2026-140250",
+      "osv_id": "GHSA-3wwj-8j6r-q339",
+      "aliases": [
+        "CVE-2026-140250"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.5.5",
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140249",
+      "osv_id": "GHSA-4pf9-5fpx-xmr6",
+      "aliases": [
+        "CVE-2026-140249"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.5.5",
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
       "cve": "CVE-2021-37713",
       "osv_id": "GHSA-5955-9wpr-37jh",
       "aliases": [
@@ -280168,6 +281412,72 @@
           "introduced": "6.0.0",
           "introduced_exclusive": false,
           "fixed": "6.1.9",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140248",
+      "osv_id": "GHSA-6wwr-g865-f46r",
+      "aliases": [
+        "CVE-2026-140248"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.5.22",
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140241",
+      "osv_id": "GHSA-72fp-85cc-g945",
+      "aliases": [
+        "CVE-2026-140241"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.5.22",
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140240",
+      "osv_id": "GHSA-7c32-79xj-j3jp",
+      "aliases": [
+        "CVE-2026-140240"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.2",
           "last_affected": null
         }
       ],
@@ -280234,6 +281544,72 @@
           "introduced": null,
           "introduced_exclusive": false,
           "fixed": "7.5.18",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140229",
+      "osv_id": "GHSA-9239-v992-p74f",
+      "aliases": [
+        "CVE-2026-140229"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140251",
+      "osv_id": "GHSA-98v3-7xjr-fg83",
+      "aliases": [
+        "CVE-2026-140251"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.5.22",
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140231",
+      "osv_id": "GHSA-9hmx-4f52-v64x",
+      "aliases": [
+        "CVE-2026-140231"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
           "last_affected": null
         }
       ],
@@ -280320,6 +281696,28 @@
     {
       "ecosystem": "npm",
       "package": "tar",
+      "cve": "CVE-2026-140239",
+      "osv_id": "GHSA-ffhw-4r4q-5cwv",
+      "aliases": [
+        "CVE-2026-140239"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
       "cve": "CVE-2015-8860",
       "osv_id": "GHSA-gfjr-3jmm-4g9v",
       "aliases": [
@@ -280334,6 +281732,28 @@
           "introduced": null,
           "introduced_exclusive": false,
           "fixed": "2.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140247",
+      "osv_id": "GHSA-gvrf-jx37-rjv5",
+      "aliases": [
+        "CVE-2026-140247"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
           "last_affected": null
         }
       ],
@@ -280364,6 +281784,28 @@
     {
       "ecosystem": "npm",
       "package": "tar",
+      "cve": "CVE-2026-140246",
+      "osv_id": "GHSA-hqgx-p3r3-2cfg",
+      "aliases": [
+        "CVE-2026-140246"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
       "cve": "CVE-2018-20834",
       "osv_id": "GHSA-j44m-qm6p-hp7m",
       "aliases": [
@@ -280384,6 +281826,116 @@
           "introduced": null,
           "introduced_exclusive": false,
           "fixed": "2.2.2",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140245",
+      "osv_id": "GHSA-jmj2-9c5q-vw73",
+      "aliases": [
+        "CVE-2026-140245"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.5.5",
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140244",
+      "osv_id": "GHSA-mhqm-9wj8-w7r4",
+      "aliases": [
+        "CVE-2026-140244"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140238",
+      "osv_id": "GHSA-mpg7-vg3p-wc3m",
+      "aliases": [
+        "CVE-2026-140238"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite \u2192 npm postinstall RCE on Windows)",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140237",
+      "osv_id": "GHSA-p96f-8xj2-g85p",
+      "aliases": [
+        "CVE-2026-140237"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.0.0",
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140242",
+      "osv_id": "GHSA-ph3c-p786-j4rp",
+      "aliases": [
+        "CVE-2026-140242"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.0.0",
+          "introduced_exclusive": false,
+          "fixed": "7.5.24",
           "last_affected": null
         }
       ],
@@ -280440,6 +281992,28 @@
           "introduced": "6.0.0",
           "introduced_exclusive": false,
           "fixed": "6.1.9",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140236",
+      "osv_id": "GHSA-qv2w-fc3h-pm27",
+      "aliases": [
+        "CVE-2026-140236"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
           "last_affected": null
         }
       ],
@@ -280532,6 +282106,28 @@
     {
       "ecosystem": "npm",
       "package": "tar",
+      "cve": "CVE-2026-140235",
+      "osv_id": "GHSA-rgjp-p5j7-w36x",
+      "aliases": [
+        "CVE-2026-140235"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "7.5.0",
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
       "cve": "CVE-2026-53655",
       "osv_id": "GHSA-vmf3-w455-68vh",
       "aliases": [
@@ -280568,6 +282164,50 @@
           "introduced": null,
           "introduced_exclusive": false,
           "fixed": "7.5.18",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140234",
+      "osv_id": "GHSA-wpwg-r92p-fjjh",
+      "aliases": [
+        "CVE-2026-140234"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "cve": "CVE-2026-140230",
+      "osv_id": "GHSA-xm6h-2993-3ch9",
+      "aliases": [
+        "CVE-2026-140230"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "8.0.0",
           "last_affected": null
         }
       ],
@@ -283072,6 +284712,28 @@
     {
       "ecosystem": "npm",
       "package": "vite",
+      "cve": "CVE-2026-140098",
+      "osv_id": "GHSA-qppr-rxr4-jjq2",
+      "aliases": [
+        "CVE-2026-140098"
+      ],
+      "cvss": null,
+      "severity": "MEDIUM",
+      "summary": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": "8.4.0-beta.1",
+          "introduced_exclusive": false,
+          "fixed": "8.4.0-beta.2",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "vite",
       "cve": "CVE-2026-112944",
       "osv_id": "GHSA-r825-w8mm-5pxw",
       "aliases": [
@@ -283680,6 +285342,46 @@
           "introduced": null,
           "introduced_exclusive": false,
           "fixed": "1.0.1",
+          "last_affected": null
+        }
+      ],
+      "versions": []
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ws",
+      "cve": "CVE-2026-140009",
+      "osv_id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "cvss": null,
+      "severity": "HIGH",
+      "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+      "source": "osv",
+      "ranges": [
+        {
+          "introduced": null,
+          "introduced_exclusive": false,
+          "fixed": "5.2.8",
+          "last_affected": null
+        },
+        {
+          "introduced": "6.0.0",
+          "introduced_exclusive": false,
+          "fixed": "6.2.7",
+          "last_affected": null
+        },
+        {
+          "introduced": "7.0.0",
+          "introduced_exclusive": false,
+          "fixed": "7.5.14",
+          "last_affected": null
+        },
+        {
+          "introduced": "8.0.0",
+          "introduced_exclusive": false,
+          "fixed": "8.23.0",
           "last_affected": null
         }
       ],

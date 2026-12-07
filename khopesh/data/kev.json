@@ -1,10 +1,58 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
-  "catalog_version": "2026.11.27",
-  "date_released": "2026-11-27T18:03:12.5733Z",
-  "generated_at": "2026-11-30T05:14:59Z",
-  "count": 1808,
+  "catalog_version": "2026.12.04",
+  "date_released": "2026-12-04T18:49:17.5459Z",
+  "generated_at": "2026-12-07T05:17:57Z",
+  "count": 1814,
   "cves": {
+    "CVE-2026-139934": {
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": "Unknown",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)"
+    },
+    "CVE-2026-80325": {
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": "Unknown",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingIDM"
+    },
+    "CVE-2026-80326": {
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": "Unknown",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingIDM"
+    },
+    "CVE-2026-87887": {
+      "date_added": "2026-12-03",
+      "due_date": "2026-12-17",
+      "ransomware": "Unknown",
+      "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "vendor": "Acronis",
+      "product": "Acronis Backup"
+    },
+    "CVE-2026-125160": {
+      "date_added": "2026-11-30",
+      "due_date": "2026-12-14",
+      "ransomware": "Unknown",
+      "name": "TYPO3 CMS Information Disclosure Vulnerability",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS"
+    },
+    "CVE-2026-61500": {
+      "date_added": "2026-11-30",
+      "due_date": "2026-12-03",
+      "ransomware": "Unknown",
+      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)"
+    },
     "CVE-2026-120705": {
       "date_added": "2026-11-27",
       "due_date": "2026-11-30",
